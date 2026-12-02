@@ -5,6 +5,7 @@ Hindi-first Advaita Vedanta reflection app. Educational and contemplative; it do
 ## Features
 - Hindi and English interface
 - Guided self-inquiry, Advaita concepts, mahavakya study and daily reflection
+- Structured Advaita learning path: qualifications, practice, core doctrines, Upanishad study, comparative philosophy and everyday application (Hindi and English)
 - Introductory libraries of Indian and world philosophers (including Osho), mathematics, physics and astronomy
 - Cheiro-inspired palmistry study: major lines, mounts and hand types, with clear scientific-limit notes
 - Offline-ready PWA
