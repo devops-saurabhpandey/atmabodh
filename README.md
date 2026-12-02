@@ -1,0 +1,18 @@
+# AtmaBodh — आत्मबोध
+
+Hindi-first Advaita Vedanta reflection app. Educational and contemplative; it does not promise enlightenment or replace a qualified teacher.
+
+## Features
+- Hindi and English interface
+- Guided self-inquiry, Advaita concepts, mahavakya study and daily reflection
+- Offline-ready PWA
+- Android debug APK built by GitHub Actions
+
+## Web
+In repository Settings → Pages, select GitHub Actions as the deployment source. The Pages workflow publishes on every push to main.
+
+## Android APK
+Open Actions → Build Android APK after a push to main. Download the AtmaBodh-debug-apk artifact after a successful run.
+
+## Privacy
+Reflection entries stay in this browser/device using localStorage. No account or analytics are required.
