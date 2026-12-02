@@ -1,1 +1,1 @@
-{"appId":"org.shivasha.atmabodh","appName":"AtmaBodh","webDir":".","bundledWebRuntime":false,"server":{"androidScheme":"https"}}
+{"appId":"org.shivasha.atmabodh","appName":"AtmaBodh","webDir":"www","bundledWebRuntime":false,"server":{"androidScheme":"https"}}
