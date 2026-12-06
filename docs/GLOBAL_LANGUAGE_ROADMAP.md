@@ -6,8 +6,8 @@ The app now offers 25 selectable language codes (Hindi and English plus 23 addit
 
 ## Translation integrity
 
-- Hindi and English are the currently available complete content packs.
-- Other languages are explicitly marked as fallback until reviewed translations are shipped.
+- Hindi and English are the currently available complete content packs. Bengali, Marathi, Tamil, Telugu and Gujarati have starter translations for 19 shared interface labels only; the rest of each screen and all study content still use English fallback.
+- Other languages are explicitly marked as fallback until reviewed translations are shipped. Five Indian languages are marked partial-ui, not fully available.
 - For those languages, study content currently falls back to English and a visible notice explains this.
 - Never label machine-generated or partial text as a complete translation.
 
