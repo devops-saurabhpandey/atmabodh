@@ -27,25 +27,25 @@
       "code": "bn",
       "nativeName": "বাংলা",
       "englishName": "Bengali",
-      "status": "fallback"
+      "status": "partial-ui"
     },
     {
       "code": "te",
       "nativeName": "తెలుగు",
       "englishName": "Telugu",
-      "status": "fallback"
+      "status": "partial-ui"
     },
     {
       "code": "mr",
       "nativeName": "मराठी",
       "englishName": "Marathi",
-      "status": "fallback"
+      "status": "partial-ui"
     },
     {
       "code": "ta",
       "nativeName": "தமிழ்",
       "englishName": "Tamil",
-      "status": "fallback"
+      "status": "partial-ui"
     },
     {
       "code": "ur",
@@ -57,7 +57,7 @@
       "code": "gu",
       "nativeName": "ગુજરાતી",
       "englishName": "Gujarati",
-      "status": "fallback"
+      "status": "partial-ui"
     },
     {
       "code": "kn",
@@ -161,5 +161,6 @@
       "englishName": "Indonesian",
       "status": "fallback"
     }
-  ]
+  ],
+  "translationPolicy": "Hindi and English are the complete current content languages. Bengali, Marathi, Tamil, Telugu and Gujarati have reviewed starter translations for 19 shared interface labels only; remaining sections/content fall back to English. All other locales fall back to English."
 }
