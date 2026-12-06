@@ -2,7 +2,7 @@
 
 ## First phase: language selector and locale foundation
 
-The app now offers 26 selectable language codes (Hindi and English plus 24 additional languages) with native-script names, remembers the selection on the device, and switches document direction for Arabic and Urdu.
+The app now offers 25 selectable language codes (Hindi and English plus 23 additional languages) with native-script names, remembers the selection on the device, and switches document direction for Arabic and Urdu.
 
 ## Translation integrity
 
