@@ -144,12 +144,6 @@
       "status": "fallback"
     },
     {
-      "code": "it",
-      "nativeName": "Italiano",
-      "englishName": "Italian",
-      "status": "fallback"
-    },
-    {
       "code": "ko",
       "nativeName": "한국어",
       "englishName": "Korean",
@@ -165,12 +159,6 @@
       "code": "id",
       "nativeName": "Bahasa Indonesia",
       "englishName": "Indonesian",
-      "status": "fallback"
-    },
-    {
-      "code": "sw",
-      "nativeName": "Kiswahili",
-      "englishName": "Swahili",
       "status": "fallback"
     }
   ]
