@@ -7,6 +7,7 @@ Hindi-first Advaita Vedanta reflection app. Educational and contemplative; it do
 - Guided self-inquiry, Advaita concepts, mahavakya study and daily reflection
 - Epic study catalogue: Valmiki Ramayana (seven kandas), Mahabharata (18 parvas) and expanded Bhagavad Gita (18 chapters / traditional 700 verses), with Hindi and English summaries\n- Patanjali Yoga library: Yoga Sutra, eight limbs, yamas, niyamas, meditation, kaivalya and major commentaries\n- Rishi, muni and acharya library with 24 profiles and their associated works across Vedic literature, Upanishads, darshana, epics, Ayurveda, grammar and arts; traditional attributions are clearly qualified\n- Structured Advaita learning path: qualifications, practice, core doctrines, Upanishad study, comparative philosophy and everyday application (Hindi and English)
 - Introductory libraries of Indian and world philosophers (including Osho), mathematics, physics and astronomy
+- Bilingual Secrets of Pyramids study section: Egyptian and Nubian monuments, Mesoamerican pyramids, engineering, astronomy, chambers, funerary beliefs and evidence checks for popular mystery claims
 - Cheiro-inspired palmistry study: major lines, mounts and hand types, with clear scientific-limit notes
 - Offline-ready PWA
 - Android debug APK built by GitHub Actions
