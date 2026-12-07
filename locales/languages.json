@@ -1,0 +1,166 @@
+{
+  "schemaVersion": 1,
+  "product": "AtmaBodh",
+  "policy": "A language is marked available only when its reviewed interface and study-content translation pack is complete. Otherwise use English fallback and disclose it.",
+  "fallback": {
+    "hi": "hi",
+    "allOtherLanguages": "en"
+  },
+  "rtl": [
+    "ar",
+    "ur"
+  ],
+  "languages": [
+    {
+      "code": "hi",
+      "nativeName": "हिंदी",
+      "englishName": "Hindi",
+      "status": "available"
+    },
+    {
+      "code": "en",
+      "nativeName": "English",
+      "englishName": "English",
+      "status": "available"
+    },
+    {
+      "code": "bn",
+      "nativeName": "বাংলা",
+      "englishName": "Bengali",
+      "status": "partial-ui"
+    },
+    {
+      "code": "te",
+      "nativeName": "తెలుగు",
+      "englishName": "Telugu",
+      "status": "partial-ui"
+    },
+    {
+      "code": "mr",
+      "nativeName": "मराठी",
+      "englishName": "Marathi",
+      "status": "partial-ui"
+    },
+    {
+      "code": "ta",
+      "nativeName": "தமிழ்",
+      "englishName": "Tamil",
+      "status": "partial-ui"
+    },
+    {
+      "code": "ur",
+      "nativeName": "اردو",
+      "englishName": "Urdu",
+      "status": "fallback"
+    },
+    {
+      "code": "gu",
+      "nativeName": "ગુજરાતી",
+      "englishName": "Gujarati",
+      "status": "partial-ui"
+    },
+    {
+      "code": "kn",
+      "nativeName": "ಕನ್ನಡ",
+      "englishName": "Kannada",
+      "status": "fallback"
+    },
+    {
+      "code": "ml",
+      "nativeName": "മലയാളം",
+      "englishName": "Malayalam",
+      "status": "fallback"
+    },
+    {
+      "code": "pa",
+      "nativeName": "ਪੰਜਾਬੀ",
+      "englishName": "Punjabi",
+      "status": "fallback"
+    },
+    {
+      "code": "or",
+      "nativeName": "ଓଡ଼ିଆ",
+      "englishName": "Odia",
+      "status": "fallback"
+    },
+    {
+      "code": "as",
+      "nativeName": "অসমীয়া",
+      "englishName": "Assamese",
+      "status": "fallback"
+    },
+    {
+      "code": "sa",
+      "nativeName": "संस्कृतम्",
+      "englishName": "Sanskrit",
+      "status": "fallback"
+    },
+    {
+      "code": "es",
+      "nativeName": "Español",
+      "englishName": "Spanish",
+      "status": "fallback"
+    },
+    {
+      "code": "fr",
+      "nativeName": "Français",
+      "englishName": "French",
+      "status": "fallback"
+    },
+    {
+      "code": "ar",
+      "nativeName": "العربية",
+      "englishName": "Arabic",
+      "status": "fallback"
+    },
+    {
+      "code": "zh",
+      "nativeName": "中文",
+      "englishName": "Chinese",
+      "status": "fallback"
+    },
+    {
+      "code": "ja",
+      "nativeName": "日本語",
+      "englishName": "Japanese",
+      "status": "fallback"
+    },
+    {
+      "code": "de",
+      "nativeName": "Deutsch",
+      "englishName": "German",
+      "status": "fallback"
+    },
+    {
+      "code": "ru",
+      "nativeName": "Русский",
+      "englishName": "Russian",
+      "status": "fallback"
+    },
+    {
+      "code": "pt",
+      "nativeName": "Português",
+      "englishName": "Portuguese",
+      "status": "fallback"
+    },
+    {
+      "code": "ko",
+      "nativeName": "한국어",
+      "englishName": "Korean",
+      "status": "fallback"
+    },
+    {
+      "code": "tr",
+      "nativeName": "Türkçe",
+      "englishName": "Turkish",
+      "status": "fallback"
+    },
+    {
+      "code": "id",
+      "nativeName": "Bahasa Indonesia",
+      "englishName": "Indonesian",
+      "status": "fallback"
+    }
+  ],
+  "translationPolicy": "Hindi and English are the complete current content languages. Bengali, Marathi, Tamil, Telugu and Gujarati have reviewed starter translations for 19 shared interface labels only; remaining sections/content fall back to English. All other locales fall back to English."
+}

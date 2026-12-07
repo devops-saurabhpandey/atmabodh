@@ -3,6 +3,7 @@
 Hindi-first Advaita Vedanta reflection app. Educational and contemplative; it does not promise enlightenment or replace a qualified teacher.
 
 ## Features
+- Global language selector foundation: 25 languages, including Hindi and English; persistent preference, Arabic/Urdu RTL direction, and explicit English fallback notices until reviewed translations are shipped
 - Hindi and English interface
 - Guided self-inquiry, Advaita concepts, mahavakya study and daily reflection
 - Epic study catalogue: Valmiki Ramayana (seven kandas), Mahabharata (18 parvas) and expanded Bhagavad Gita (18 chapters / traditional 700 verses), with Hindi and English summaries\n- Patanjali Yoga library: Yoga Sutra, eight limbs, yamas, niyamas, meditation, kaivalya and major commentaries\n- Rishi, muni and acharya library with 24 profiles and their associated works across Vedic literature, Upanishads, darshana, epics, Ayurveda, grammar and arts; traditional attributions are clearly qualified\n- Structured Advaita learning path: qualifications, practice, core doctrines, Upanishad study, comparative philosophy and everyday application (Hindi and English)
